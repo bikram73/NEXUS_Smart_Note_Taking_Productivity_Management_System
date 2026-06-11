@@ -1,6 +1,6 @@
 # 🌌 NEXUS Workspace
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Precision-engineered productivity at the speed of thought.**
 
@@ -118,6 +118,6 @@ NEXUS utilizes the **Gemini API** (Server-Side) to provide:
 
 ## 📄 License
 
-This project is licensed under the [MIT License](LICENSE.md).
+This project is licensed under the [MIT License](LICENSE).
 
 © 2026 NEXUS Productivity Suite. Built with precision and dark glassmorphic engineering.
