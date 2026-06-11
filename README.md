@@ -20,13 +20,13 @@ NEXUS is an all-in-one performance framework designed for professionals. It inte
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** [React 18](https://reactjs.org/) + [TypeScript](https://www.typescriptlang.org/)
- **Build Tool:** [Vite](https://vitejs.dev/)
- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
- **Animations:** [Motion (Framer Motion)](https://motion.dev/)
- **Icons:** [Lucide React](https://lucide.dev/)
- **API Communication:** Fetch API with Bearer Token Auth
- **Backend (Expected):** Node.js/Express (compatible with `/api` routes defined in the frontend)
+*   **Frontend:** React 18 + TypeScript
+*   **Build Tool:** Vite
+*   **Styling:** Tailwind CSS
+*   **Animations:** Motion (Framer Motion)
+*   **Icons:** Lucide React
+*   **API Communication:** Fetch API with Bearer Token Auth
+*   **Backend:** Node.js/Express (Expected implementation for `/api` routes)
 
 ---
 
@@ -65,7 +65,7 @@ NEXUS_Smart_Note_Taking_Productivity_Management_System/
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository-url>
+   git clone bikram73/NEXUS_Smart_Note_Taking_Productivity_Management_System
    cd NEXUS_Smart_Note_Taking_Productivity_Management_System
    ```
 
@@ -79,19 +79,43 @@ NEXUS_Smart_Note_Taking_Productivity_Management_System/
    npm run dev
    ```
 
-4. **Access the app:**
-   Open your browser and navigate to `http://localhost:5173`.
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
+---
+
+## 📖 Usage Guide
+
+*   **Gateway Access:** Start with the **Instant Guest Access** to explore the UI with local sandbox data. Sign up for a permanent account to sync data across devices.
+*   **Contextual Notes:** Use the Markdown editor to draft plans. Click the ✨ Sparkles icon to let the AI summarize your notes into actionable tasks.
+*   **The Matrix:** Drag and drop (planned) or categorize tasks into the Eisenhower quadrants to visualize what truly needs your attention.
+*   **Focus Cycles:** Select a task from your Roadmap and bind it to the **Pomodoro Timer**. The timer will notify you with synthetic audio cues when a cycle completes.
+*   **Performance Tracking:** Visit the **Dashboard** to see your productivity velocity—a calculation of tasks completed versus time spent in deep focus.
+
+---
+
+## 🗺️ Roadmap
+
+- [ ] **Multi-user Collaboration:** Live editing on shared notebooks.
+- [ ] **Mobile Native Sync:** Dedicated iOS/Android wrappers using Capacitor.
+- [ ] **Custom Themes:** User-definable glassmorphic accent colors.
+- [ ] **Third-party Integrations:** Syncing with GitHub Issues and Google Calendar.
+- [ ] **Voice Commands:** AI-driven task entry via voice-to-text.
 
 ---
 
 ## 🧠 AI Integration
 
 NEXUS utilizes the **Gemini API** (Server-Side) to provide:
-- **Executive Summaries:** Automatically extract key points and action items from lengthy notes.
-- **Workflow Triage:** Analyzes your current task list to recommend the most impactful item to focus on next.
+*   **Executive Summaries:** Extracts key themes and high-level milestones from complex markdown files.
+*   **Action Item Extraction:** Automatically detects potential tasks within your notes and offers to add them to your Roadmap.
+*   **Workflow Triage:** Evaluates task priority, due dates, and your current energy levels to suggest the next best activity.
 
 ---
 
 ## 📄 License
 
-© 2026 NEXUS Productivity Suite. Built with React and dark glassmorphic engineering.
+Distributed under the MIT License. See `LICENSE` for more information.
+
+© 2026 NEXUS Productivity Suite. Built with precision and dark glassmorphic engineering.
