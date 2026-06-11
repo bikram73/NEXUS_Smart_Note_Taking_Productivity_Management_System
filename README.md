@@ -1,7 +1,5 @@
 # 🌌 NEXUS Workspace
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
 **Precision-engineered productivity at the speed of thought.**
 
 NEXUS is an all-in-one performance framework designed for professionals. It integrates markdown notebooks, agile roadmap logs, priority matrices, and interactive Pomodoro focus chambers into a single, unified, dark glassmorphic workspace.
