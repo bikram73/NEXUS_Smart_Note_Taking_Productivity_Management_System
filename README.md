@@ -116,6 +116,6 @@ NEXUS utilizes the **Gemini API** (Server-Side) to provide:
 
 ## 📄 License
 
-Distributed under the MIT License. See LICENSE for more information.
+This project is licensed under the **MIT License**. See the [LICENSE.md](LICENSE.md) file for the full legal text and permissions.
 
 © 2026 NEXUS Productivity Suite. Built with precision and dark glassmorphic engineering.
