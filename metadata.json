@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS Workspace",
+  "description": "All-in-one productivity workspace combining smart note-taking, tasks, Pomodoro focus tracking, and Eisenhower priority classification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
